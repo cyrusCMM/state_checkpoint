@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #edf3fa; color: #17263f; }
+.page { min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 60px 18px; }
+.panel { width: 100%; max-width: 670px; background: white; border-radius: 18px; padding: 36px; box-shadow: 0 12px 45px rgba(13, 41, 75, .10); }
+.eyebrow { color: #2664a7; font-size: 12px; font-weight: 800; letter-spacing: 1.6px; }
+h1 { font-size: 29px; margin: 9px 0 12px; }
+.intro { line-height: 1.6; color: #596a7d; }
+.toggle-button { background: #165ba8; border: none; border-radius: 9px; color: white; font-weight: bold; font-size: 15px; cursor: pointer; padding: 13px 21px; margin: 14px 0 21px; }
+.toggle-button:hover { background: #0e467f; }
+.profile-card { display: flex; align-items: center; gap: 20px; border: 1px solid #dce5ef; border-radius: 12px; padding: 20px; margin-bottom: 20px; background: #fafcff; }
+.profile-photo { width: 110px; height: 110px; object-fit: cover; border-radius: 12px; flex-shrink: 0; }
+.profile-details h2 { margin: 0 0 4px; font-size: 22px; }
+.profile-details p { line-height: 1.5; margin: 7px 0; }
+.profession { font-weight: bold; color: #165ba8; }
+.timer-box { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: 12px; border-radius: 10px; padding: 20px; margin-top: 4px; background: #eaf3ff; }
+.timer-label { font-weight: 600; }
+.timer-box strong { color: #15569f; font-size: 23px; }
+.note { color: #6d7b89; font-size: 13px; line-height: 1.5; }
+@media (max-width: 520px) { .panel { padding: 22px; } h1 { font-size: 24px; } .profile-card { flex-direction: column; align-items: flex-start; } .profile-photo { width: 100%; height: 180px; } }
